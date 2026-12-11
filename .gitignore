@@ -1,0 +1,19 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Compiled binaries and libraries
+*.o
+*.obj
+*.a
+*.so
+*.exe
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
